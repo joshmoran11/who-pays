@@ -1,0 +1,7 @@
+{
+  "name": "Who Pays Mobile",
+  "description": "A mobile-first rewards and sweepstakes app that turns everyday spending into promotional entries and fun prizes.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
